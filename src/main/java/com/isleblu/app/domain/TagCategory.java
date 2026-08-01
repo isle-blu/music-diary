@@ -1,4 +1,4 @@
-package com.musicdiary.app.domain;
+package com.isleblu.app.domain;
 
 public enum TagCategory {
     CONTEXT,

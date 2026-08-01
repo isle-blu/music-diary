@@ -1,6 +1,6 @@
-package com.musicdiary.app.repository;
+package com.isleblu.app.repository;
 
-import com.musicdiary.app.domain.PlaylistMusic;
+import com.isleblu.app.domain.PlaylistMusic;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 

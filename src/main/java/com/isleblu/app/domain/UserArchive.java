@@ -1,9 +1,7 @@
-package com.musicdiary.app.domain;
+package com.isleblu.app.domain;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
 import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -18,30 +16,29 @@ import lombok.NoArgsConstructor;
 
 @Getter
 @Entity
-@Table(name = "playlist_tags")
+@Table(name = "user_archives")
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
-public class PlaylistTag {
+public class UserArchive extends BaseTimeEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "playlist_id", nullable = false)
-    private Playlist playlist;
+    @JoinColumn(name = "user_id", nullable = false)
+    private User user;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "tag_id", nullable = false)
-    private Tag tag;
+    @JoinColumn(name = "music_id", nullable = false)
+    private Music music;
 
-    @Enumerated(EnumType.STRING)
-    @Column(name = "created_by", nullable = false)
-    private CreatedByType createdBy;
+    @Column(columnDefinition = "TEXT")
+    private String review;
 
     @Builder
-    public PlaylistTag(Playlist playlist, Tag tag, CreatedByType createdBy) {
-        this.playlist = playlist;
-        this.tag = tag;
-        this.createdBy = createdBy;
+    public UserArchive(User user, Music music, String review) {
+        this.user = user;
+        this.music = music;
+        this.review = review;
     }
 }

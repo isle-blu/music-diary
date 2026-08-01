@@ -1,7 +1,7 @@
-package com.musicdiary.app.repository;
+package com.isleblu.app.repository;
 
-import com.musicdiary.app.domain.Tag;
-import com.musicdiary.app.domain.TagCategory;
+import com.isleblu.app.domain.Tag;
+import com.isleblu.app.domain.TagCategory;
 import java.util.List;
 import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;

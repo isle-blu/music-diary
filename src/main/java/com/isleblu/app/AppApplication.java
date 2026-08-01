@@ -1,4 +1,4 @@
-package com.musicdiary.app;
+package com.isleblu.app;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
