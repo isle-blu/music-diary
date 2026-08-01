@@ -14,8 +14,8 @@
 
  :: Spring Boot ::                (v3.5.0)
 
-2026-06-28T10:02:21.597+09:00  INFO 75411 --- [app] [           main] com.musicdiary.app.AppApplication        : Starting AppApplication using Java 17.0.19 with PID 75411 (/Users/dingding/code/playlist_project/build/classes/java/main started by dingding in /Users/dingding/code/playlist_project)
-2026-06-28T10:02:21.602+09:00  INFO 75411 --- [app] [           main] com.musicdiary.app.AppApplication        : The following 1 profile is active: "local"
+2026-06-28T10:02:21.597+09:00  INFO 75411 --- [app] [           main] com.isleblu.app.AppApplication        : Starting AppApplication using Java 17.0.19 with PID 75411 (/Users/dingding/code/playlist_project/build/classes/java/main started by dingding in /Users/dingding/code/playlist_project)
+2026-06-28T10:02:21.602+09:00  INFO 75411 --- [app] [           main] com.isleblu.app.AppApplication        : The following 1 profile is active: "local"
 2026-06-28T10:02:22.528+09:00  INFO 75411 --- [app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
 2026-06-28T10:02:22.605+09:00  INFO 75411 --- [app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 7 JPA repository interfaces.
 2026-06-28T10:02:23.269+09:00  INFO 75411 --- [app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
@@ -109,7 +109,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -190,7 +190,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -271,7 +271,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -361,7 +361,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -439,7 +439,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -526,7 +526,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -610,7 +610,7 @@ org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: org.postgresql.util.PSQLException: ERROR: permission denied for schema public
   Position: 19
 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
@@ -747,7 +747,7 @@ org.springframework.beans.factory.BeanCreationException: Error creating bean wit
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362) ~[spring-boot-3.5.0.jar:3.5.0]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351) ~[spring-boot-3.5.0.jar:3.5.0]
-	at com.musicdiary.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
+	at com.isleblu.app.AppApplication.main(AppApplication.java:10) ~[main/:na]
 Caused by: java.lang.RuntimeException: Could not postProcess org.springframework.security.config.annotation.web.builders.WebSecurity@17541204 of type class org.springframework.security.config.annotation.web.builders.WebSecurity
 	at org.springframework.security.config.annotation.configuration.AutowireBeanFactoryObjectPostProcessor.postProcess(AutowireBeanFactoryObjectPostProcessor.java:71) ~[spring-security-config-6.5.0.jar:6.5.0]
 	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration.setFilterChainProxySecurityConfigurer(WebSecurityConfiguration.java:159) ~[spring-security-config-6.5.0.jar:6.5.0]

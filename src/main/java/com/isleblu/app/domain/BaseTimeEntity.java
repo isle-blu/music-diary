@@ -1,4 +1,4 @@
-package com.musicdiary.app.domain;
+package com.isleblu.app.domain;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.MappedSuperclass;
